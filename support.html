@@ -3,106 +3,177 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Support | Reisekosten LRA</title>
+    <title>Hilfe &amp; Support | Reisekosten</title>
     <meta
       name="description"
-      content="Support-Seite zur iOS-App Reisekosten LRA."
+      content="Hilfe und Kontakt zur iOS-App Reisekosten: Routen, PDF-Export, Widget, Erinnerungen, Kalender und Backups."
     />
+    <meta name="theme-color" content="#2a55b8" />
+    <link rel="icon" href="assets/app-icon.png" />
+    <link rel="apple-touch-icon" href="assets/app-icon.png" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <main class="page">
-      <section class="hero">
-        <div class="hero-layout">
-          <div>
-            <div class="brand-row">
-              <img
-                class="brand-icon"
-                src="assets/app-icon.png"
-                alt="App-Icon von Reisekosten LRA"
-              />
-              <span class="badge">Support</span>
-            </div>
-            <h1>Hilfe fuer Reisekosten LRA</h1>
-            <p class="lede">
-              Reisekosten LRA unterstuetzt bei der Erfassung von Fahrten,
-              Kilometerpauschalen und PDF-Exporten. Wenn etwas nicht wie
-              erwartet funktioniert, findest du hier die wichtigsten Kontakt-
-              und Hilfsinformationen.
-            </p>
-            <div class="pill-list" aria-label="Support-Themen">
-              <span class="pill">Routen</span>
-              <span class="pill">PDF</span>
-              <span class="pill">Profile</span>
-            </div>
-            <nav class="nav" aria-label="Seitennavigation">
-              <a href="mailto:daniel.wehner@kg.de">E-Mail senden</a>
-              <a class="secondary" href="datenschutz.html">Datenschutz</a>
-              <a class="secondary" href="index.html">Startseite</a>
-            </nav>
-          </div>
+    <header class="topbar">
+      <div class="wrap">
+        <a class="logo" href="index.html">
+          <img src="assets/app-icon.png" alt="" />
+          <span>Reisekosten</span>
+        </a>
+        <nav class="topnav" aria-label="Hauptnavigation">
+          <a href="index.html">Start</a>
+          <a href="support.html" aria-current="page">Hilfe</a>
+          <a href="datenschutz.html">Datenschutz</a>
+        </nav>
+      </div>
+    </header>
 
-          <aside class="showcase" aria-label="App-Vorschau">
-            <div class="showcase-card">
-              <img
-                class="app-shot"
-                src="assets/app-preview.png"
-                alt="Vorschau der App Reisekosten LRA"
-              />
+    <main class="wrap">
+      <section class="hero compact">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <span class="eyebrow">
+              <img src="assets/app-icon.png" alt="" />
+              Hilfe &amp; Support
+            </span>
+            <h1>Wie können wir helfen?</h1>
+            <p class="lede">
+              Antworten auf häufige Fragen zu Routen, Export, Widget,
+              Erinnerungen und Backups. Nicht dabei? Schreib uns einfach.
+            </p>
+            <div class="actions">
+              <a class="btn" href="mailto:daniel.wehner@kg.de?subject=Reisekosten%20Support">E-Mail schreiben</a>
+              <a class="btn ghost" href="#fragen">Häufige Fragen</a>
             </div>
-          </aside>
+          </div>
         </div>
       </section>
 
-      <section class="grid">
-        <article class="card">
-          <h2>Kontakt</h2>
-          <p><strong>E-Mail:</strong> <a href="mailto:daniel.wehner@kg.de">daniel.wehner@kg.de</a></p>
-          <p><strong>Antwortzeit:</strong> in der Regel innerhalb weniger Werktage</p>
-          <p class="muted">
-            Bitte beschreibe bei Rueckfragen moeglichst kurz das Geraet, die
-            iOS-Version und den betroffenen Bildschirm der App.
-          </p>
-        </article>
+      <div class="content">
+        <aside class="toc" aria-label="Inhalt">
+          <a href="#fragen">Häufige Fragen</a>
+          <a href="#kontakt">Kontakt</a>
+          <a href="#hinweise">Gut zu wissen</a>
+          <div class="card contact-card">
+            <strong>Antwort meist innerhalb weniger Werktage</strong>
+            <p class="meta"><a href="mailto:daniel.wehner@kg.de">daniel.wehner@kg.de</a></p>
+          </div>
+        </aside>
 
-        <article class="card">
-          <h2>Typische Themen</h2>
-          <ul>
-            <li>Routen- und Kilometerberechnung</li>
-            <li>PDF-Export und Monatsauswertungen</li>
-            <li>Profile, Firmenname und Kilometerpauschalen</li>
-            <li>Backups, Import und Wiederherstellung</li>
-          </ul>
-        </article>
-      </section>
+        <div class="prose">
+          <div id="fragen">
+            <details open>
+              <summary>Wie füge ich das Widget hinzu?</summary>
+              <p>
+                Auf dem Homescreen lange auf eine freie Stelle drücken, oben
+                links auf „+“ tippen, nach „Reisekosten“ suchen und die Größe
+                wählen. Das mittlere Widget hat zusätzlich die Tasten „Neue
+                Fahrt“ und „Wiederholen“.
+              </p>
+            </details>
+            <details>
+              <summary>Wie funktionieren die Erinnerungen?</summary>
+              <p>
+                Unter Einstellungen › Erinnerungen gibt es zwei Schalter: eine
+                wöchentliche Erinnerung zum Nachtragen (Wochentag und Uhrzeit
+                frei wählbar) und die Erinnerung zum Monatsabschluss. Diese
+                kommt am letzten Tag des Monats um 18 Uhr und am 3. des
+                Folgemonats – solange der Monat Fahrten hat und noch nicht
+                exportiert wurde. Beim ersten Einschalten fragt iOS nach der
+                Erlaubnis für Mitteilungen.
+              </p>
+            </details>
+            <details>
+              <summary>Die Route oder Adresssuche funktioniert nicht.</summary>
+              <p>
+                Adresssuche und Routenberechnung brauchen eine
+                Internetverbindung. Ohne Verbindung kannst du die Kilometer
+                jederzeit manuell eintragen. Tritt der Fehler dauerhaft auf,
+                schreib uns bitte die betroffenen Orte – ohne Hausnummer genügt.
+              </p>
+            </details>
+            <details>
+              <summary>Was bedeuten „Offen“, „Exportiert“ und „Erstattet“?</summary>
+              <p>
+                Jeder Monat hat einen Status. Sobald du ein PDF für den Monat
+                erstellt hast, steht er automatisch auf „Exportiert“.
+                „Erstattet“ setzt du selbst, wenn das Geld angekommen ist –
+                tippe dazu auf der Startseite auf den Status.
+              </p>
+            </details>
+            <details>
+              <summary>Woher kommen die Vorschläge aus dem Kalender?</summary>
+              <p>
+                Wenn du Einstellungen › „Fahrten aus Kalender vorschlagen“
+                einschaltest, zeigt die App Termine der letzten 14 Tage mit Ort
+                als mögliche Fahrten an. Der Kalender wird nur gelesen, nichts
+                verlässt dein Gerät.
+              </p>
+            </details>
+            <details>
+              <summary>Bleiben meine Daten bei einem Update erhalten?</summary>
+              <p>
+                Ja. Updates über den App Store oder TestFlight behalten alle
+                Fahrten, Profile und Einstellungen. Nur wenn die App gelöscht
+                wird, werden auch ihre Daten entfernt – lege daher vor dem
+                Löschen oder einem Gerätewechsel ein Backup an.
+              </p>
+            </details>
+            <details>
+              <summary>Wie sichere oder übertrage ich meine Daten?</summary>
+              <p>
+                Unter Einstellungen › Backup kannst du alle Daten als Datei
+                exportieren und auf einem anderen Gerät wieder importieren.
+                Zusätzlich legt die App automatische Sicherungen an – zu finden
+                in der Dateien-App unter „Auf meinem iPhone › Reisekosten ›
+                Sicherungen“. Vor jedem Import erstellt die App ein
+                Sicherheitsbackup.
+              </p>
+            </details>
+          </div>
 
-      <section class="card section">
-        <h2>Kurzhinweise</h2>
-        <ul>
-          <li>Die App benoetigt kein Benutzerkonto und keine Anmeldung.</li>
-          <li>Fahrtdaten werden lokal auf dem Geraet gespeichert.</li>
-          <li>
-            Fuer Karten-, Geocoding- oder Routingfunktionen koennen je nach
-            Nutzung externe Kartendienste aufgerufen werden.
-          </li>
-          <li>
-            Bei Exporten oder Backups entscheidest du selbst, wann Dateien
-            erstellt oder geteilt werden.
-          </li>
-        </ul>
-        <p class="meta">
-          Stand: August 2026
-        </p>
-      </section>
+          <article class="card" id="kontakt">
+            <h2>Kontakt</h2>
+            <p>
+              <strong>E-Mail:</strong>
+              <a href="mailto:daniel.wehner@kg.de?subject=Reisekosten%20Support">daniel.wehner@kg.de</a><br />
+              <strong>Antwortzeit:</strong> in der Regel innerhalb weniger Werktage
+            </p>
+            <p>
+              Hilfreich sind kurz: dein Gerät, die iOS-Version, die
+              App-Version (steht im App Store bzw. in TestFlight) und der
+              betroffene Bildschirm.
+            </p>
+          </article>
 
-      <section class="card section">
-        <h2>Hinweis zur Support-Seite</h2>
-        <p>
-          Diese Support-Seite dient nur der Information und Kontaktaufnahme per
-          E-Mail. Es werden hier keine direkten Nutzereingaben ueber Webformulare
-          verarbeitet.
-        </p>
-      </section>
+          <article class="card" id="hinweise">
+            <h2>Gut zu wissen</h2>
+            <ul class="summary-list">
+              <li>Kein Benutzerkonto und keine Anmeldung nötig</li>
+              <li>Fahrten, Profile und Belegfotos bleiben auf deinem Gerät</li>
+              <li>Exporte und Backups teilst nur du – die App versendet nichts automatisch</li>
+            </ul>
+            <p>
+              Für Adresssuche, Routenberechnung und Kartenanzeige werden die
+              dafür nötigen Adressen bzw. Kartenausschnitte bei externen
+              Diensten abgerufen. Details stehen im
+              <a href="datenschutz.html">Datenschutz</a>.
+            </p>
+            <p class="meta">Stand: Dezember 2026 · App-Version 1.7</p>
+          </article>
+        </div>
+      </div>
     </main>
+
+    <footer>
+      <div class="wrap">
+        <span>© 2026 Daniel Wehner · Reisekosten für iPhone</span>
+        <nav aria-label="Fußzeile">
+          <a href="index.html">Start</a>
+          <a href="datenschutz.html">Datenschutz</a>
+          <a href="mailto:daniel.wehner@kg.de">Kontakt</a>
+        </nav>
+      </div>
+    </footer>
   </body>
 </html>

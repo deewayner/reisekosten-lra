@@ -3,153 +3,203 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Datenschutz | Reisekosten LRA</title>
+    <title>Datenschutz | Reisekosten</title>
     <meta
       name="description"
-      content="Datenschutzhinweise zur iOS-App Reisekosten LRA."
+      content="Datenschutzhinweise zur iOS-App Reisekosten: lokale Speicherung, Berechtigungen und externe Dienste."
     />
+    <meta name="theme-color" content="#2a55b8" />
+    <link rel="icon" href="assets/app-icon.png" />
+    <link rel="apple-touch-icon" href="assets/app-icon.png" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <main class="page">
-      <section class="hero">
-        <div class="hero-layout">
-          <div>
-            <div class="brand-row">
-              <img
-                class="brand-icon"
-                src="assets/app-icon.png"
-                alt="App-Icon von Reisekosten LRA"
-              />
-              <span class="badge">Datenschutz</span>
-            </div>
-            <h1>Datenschutzhinweise fuer Reisekosten LRA</h1>
-            <p class="lede">
-              Diese Hinweise beschreiben, welche Daten die App verarbeitet und
-              wofuer sie verwendet werden. Die Angaben sind fuer die
-              Bereitstellung der App im Apple App Store bestimmt.
-            </p>
-            <nav class="nav" aria-label="Seitennavigation">
-              <a href="support.html">Support</a>
-              <a class="secondary" href="index.html">Startseite</a>
-            </nav>
-          </div>
+    <header class="topbar">
+      <div class="wrap">
+        <a class="logo" href="index.html">
+          <img src="assets/app-icon.png" alt="" />
+          <span>Reisekosten</span>
+        </a>
+        <nav class="topnav" aria-label="Hauptnavigation">
+          <a href="index.html">Start</a>
+          <a href="support.html">Hilfe</a>
+          <a href="datenschutz.html" aria-current="page">Datenschutz</a>
+        </nav>
+      </div>
+    </header>
 
-          <aside class="showcase" aria-label="App-Vorschau">
-            <div class="showcase-card">
-              <img
-                class="app-shot"
-                src="assets/app-preview.png"
-                alt="Vorschau der App Reisekosten LRA"
-              />
-            </div>
-          </aside>
+    <main class="wrap">
+      <section class="hero compact">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <span class="eyebrow">
+              <img src="assets/app-icon.png" alt="" />
+              Datenschutz
+            </span>
+            <h1>Deine Daten bleiben bei dir.</h1>
+            <p class="lede">
+              Welche Daten die App verarbeitet, wo sie gespeichert werden und
+              wann – und nur wann – Daten dein iPhone verlassen.
+            </p>
+          </div>
         </div>
       </section>
 
-      <section class="card">
-        <h2>1. Verantwortliche Stelle</h2>
-        <p>
-          Verantwortlich fuer diese App ist Daniel Wehner.
-        </p>
-        <p>
-          Kontakt: <a href="mailto:daniel.wehner@kg.de">daniel.wehner@kg.de</a>
-        </p>
-      </section>
+      <div class="content">
+        <aside class="toc" aria-label="Inhalt">
+          <a href="#kurz">Kurz gesagt</a>
+          <a href="#verantwortlich">Verantwortliche Stelle</a>
+          <a href="#daten">Verarbeitete Daten</a>
+          <a href="#berechtigungen">Berechtigungen</a>
+          <a href="#speicherung">Speicherung</a>
+          <a href="#dienste">Externe Dienste</a>
+          <a href="#weitergabe">Weitergabe</a>
+          <a href="#loeschung">Löschung</a>
+          <a href="#rechte">Deine Rechte</a>
+          <a href="#website">Diese Website</a>
+        </aside>
 
-      <section class="card section">
-        <h2>2. Welche Daten die App verarbeitet</h2>
-        <p>Die App kann insbesondere folgende vom Nutzer eingegebene Daten lokal verarbeiten:</p>
-        <ul>
-          <li>Profilangaben wie Name, Firmenname, Abteilung und Kilometerpauschalen</li>
-          <li>Fahrtdaten wie Datum, Uhrzeiten, Start, Ziel, Zwischenstopps und Kilometer</li>
-          <li>Kostenangaben wie Zusatzkosten, Mitnahme, Verpflegung und Unterkunft</li>
-          <li>Export- und Backup-Dateien, sofern diese vom Nutzer aktiv erstellt werden</li>
-        </ul>
-      </section>
+        <div class="prose">
+          <article class="card" id="kurz">
+            <h2>Kurz gesagt</h2>
+            <ul class="summary-list">
+              <li>Kein Benutzerkonto, keine Anmeldung</li>
+              <li>Keine Werbung, kein Tracking, keine Analysedienste</li>
+              <li>Alle Eingaben werden nur auf deinem Gerät gespeichert</li>
+              <li>Nur für Adresssuche, Route und Karte werden Daten an externe Dienste übertragen</li>
+            </ul>
+          </article>
 
-      <section class="card section">
-        <h2>3. Zweck der Verarbeitung</h2>
-        <ul>
-          <li>Berechnung von Strecken und Reisekosten</li>
-          <li>Anzeige und Verwaltung von Fahrten und Profilen</li>
-          <li>Erstellung von PDF-Exporten und Sicherungsdateien</li>
-          <li>Optionale Nutzung von Karten- und Routingfunktionen</li>
-        </ul>
-      </section>
+          <article class="card" id="verantwortlich">
+            <h2><span class="num">1</span>Verantwortliche Stelle</h2>
+            <p>Verantwortlich für diese App ist Daniel Wehner.</p>
+            <p>Kontakt: <a href="mailto:daniel.wehner@kg.de">daniel.wehner@kg.de</a></p>
+          </article>
 
-      <section class="card section">
-        <h2>4. Speicherung auf dem Geraet</h2>
-        <p>
-          Die in der App erfassten Inhalte werden grundsaetzlich lokal auf dem
-          verwendeten Geraet gespeichert. Eine automatische Registrierung oder
-          ein zentrales Benutzerkonto ist nicht erforderlich.
-        </p>
-      </section>
+          <article class="card" id="daten">
+            <h2><span class="num">2</span>Welche Daten die App verarbeitet</h2>
+            <p>Die App verarbeitet ausschließlich Daten, die du selbst eingibst oder freigibst:</p>
+            <ul>
+              <li>Profilangaben wie Name, Firmenname, Abteilung und Kilometersatz</li>
+              <li>Fahrtdaten wie Datum, Uhrzeiten, Start, Ziel, Zwischenstopps und Kilometer</li>
+              <li>Kostenangaben wie Zusatzkosten, Mitnahme, Verpflegung und Unterkunft</li>
+              <li>Fotos von Belegen, wenn du sie mit der Kamera aufnimmst oder aus deinen Fotos auswählst</li>
+              <li>Export- und Backup-Dateien, sofern du sie erstellst</li>
+            </ul>
+          </article>
 
-      <section class="card section">
-        <h2>5. Aufbewahrung und Loeschung</h2>
-        <p>
-          Die in der App gespeicherten Inhalte bleiben auf dem Geraet, bis sie
-          durch den Nutzer geaendert, geloescht oder durch das Entfernen der App
-          entfernt werden. Exportierte oder geteilte Dateien unterliegen der
-          weiteren Verwaltung durch den Nutzer.
-        </p>
-      </section>
+          <article class="card" id="berechtigungen">
+            <h2><span class="num">3</span>Berechtigungen</h2>
+            <p>Die App fragt nur nach Berechtigungen, wenn du die jeweilige Funktion nutzt:</p>
+            <ul>
+              <li><strong>Kamera und Fotos:</strong> um Belege an Zusatzkosten anzuhängen. Gespeichert werden nur die ausgewählten Bilder.</li>
+              <li><strong>Kalender (optional):</strong> um Termine mit Ort als mögliche Fahrten vorzuschlagen. Der Kalender wird nur gelesen; Termine werden nicht gespeichert und verlassen das Gerät nicht.</li>
+              <li><strong>Mitteilungen (optional):</strong> für die wöchentliche Erinnerung und die Erinnerung zum Monatsabschluss. Sie werden lokal auf dem Gerät geplant, ohne Server.</li>
+            </ul>
+            <p>Alle Berechtigungen lassen sich jederzeit in den iOS-Einstellungen widerrufen.</p>
+          </article>
 
-      <section class="card section">
-        <h2>6. Externe Dienste</h2>
-        <p>
-          Fuer Adresssuche, Kartenanzeige oder Routenberechnung kann die App
-          externe Karten- und Routingdienste ansprechen. Dabei koennen die fuer
-          die Anfrage benoetigten Orts- oder Adressdaten an den jeweiligen
-          Dienst uebermittelt werden.
-        </p>
-      </section>
+          <article class="card" id="speicherung">
+            <h2><span class="num">4</span>Speicherung auf dem Gerät</h2>
+            <p>
+              Fahrten, Profile, Einstellungen und Belegfotos liegen im
+              geschützten Speicherbereich der App auf deinem Gerät. Automatische
+              Sicherungen liegen im Ordner „Sicherungen“, den du in der
+              Dateien-App siehst. Ist auf deinem Gerät das iCloud-Backup aktiv,
+              sind diese Daten – wie bei allen Apps – Teil deines persönlichen
+              Gerätebackups bei Apple.
+            </p>
+            <p>
+              Für das Homescreen-Widget legt die App eine kleine Zusammenfassung
+              (Monat, Summe, Anzahl Fahrten, Kilometer, Status) in einem
+              gemeinsamen Speicherbereich von App und Widget auf dem Gerät ab.
+            </p>
+          </article>
 
-      <section class="card section">
-        <h2>7. Weitergabe von Daten</h2>
-        <p>
-          Eine Weitergabe personenbezogener Daten erfolgt nur, wenn sie fuer
-          die vom Nutzer ausgeloeste Funktion technisch erforderlich ist, etwa
-          bei einer Routinganfrage oder beim vom Nutzer veranlassten Dateiexport.
-        </p>
-      </section>
+          <article class="card" id="dienste">
+            <h2><span class="num">5</span>Externe Dienste</h2>
+            <p>
+              <strong>Adresssuche und Routenberechnung:</strong> Wenn du eine
+              Adresse suchst oder eine Strecke berechnen lässt, sendet die App
+              die eingegebenen Adressen bzw. die daraus ermittelten Koordinaten
+              an OpenRouteService der HeiGIT gGmbH (Heidelberg, Deutschland).
+              Der Dienst liefert Adressvorschläge, Kilometer und den
+              Streckenverlauf zurück. Name, Profil- oder Kostendaten werden
+              nicht übertragen.
+            </p>
+            <p>
+              <strong>Kartenanzeige:</strong> Für die Kartenvorschau einer Route
+              lädt die App Kartenkacheln von OpenStreetMap
+              (tile.openstreetmap.org, OpenStreetMap Foundation). Dabei werden
+              – wie bei jedem Abruf aus dem Internet – technisch die IP-Adresse
+              und der angezeigte Kartenausschnitt übermittelt.
+            </p>
+            <p>
+              Rechtsgrundlage ist die Bereitstellung der von dir angeforderten
+              Funktion (Art. 6 Abs. 1 lit. b bzw. f DSGVO). Ohne diese Dienste
+              kannst du Kilometer auch manuell eintragen.
+            </p>
+          </article>
 
-      <section class="card section">
-        <h2>8. Rechte der betroffenen Personen</h2>
-        <p>
-          Betroffene Personen koennen im Rahmen der geltenden gesetzlichen
-          Vorschriften Auskunft ueber gespeicherte Daten sowie Berichtigung,
-          Loeschung oder Einschraenkung der Verarbeitung verlangen.
-        </p>
-      </section>
+          <article class="card" id="weitergabe">
+            <h2><span class="num">6</span>Weitergabe von Daten</h2>
+            <p>
+              Darüber hinaus gibt die App keine Daten weiter. Dateien wie PDF,
+              CSV oder Backups verlassen das Gerät nur, wenn du sie selbst
+              teilst, zum Beispiel per Mail oder AirDrop.
+            </p>
+          </article>
 
-      <section class="card section">
-        <h2>9. GitHub Pages als Website-Host</h2>
-        <p>
-          Diese oeffentliche Informationsseite kann ueber GitHub Pages
-          bereitgestellt werden. Beim Aufruf einer solchen Website koennen durch
-          GitHub technische Zugriffsdaten, insbesondere IP-Adressen, zu
-          Sicherheits- und Betriebszwecken verarbeitet werden.
-        </p>
-      </section>
+          <article class="card" id="loeschung">
+            <h2><span class="num">7</span>Aufbewahrung und Löschung</h2>
+            <p>
+              Die Daten bleiben auf dem Gerät, bis du sie in der App änderst
+              oder löschst oder die App entfernst. Beim Löschen der App werden
+              auch ihre Daten und die automatischen Sicherungen entfernt.
+              Exportierte oder geteilte Dateien verwaltest du selbst.
+            </p>
+          </article>
 
-      <section class="card section">
-        <h2>10. Kontakt bei Datenschutzfragen</h2>
-        <p>
-          Bei Fragen zum Datenschutz dieser App wende dich bitte an:
-          <a href="mailto:daniel.wehner@kg.de">daniel.wehner@kg.de</a>
-        </p>
-        <p class="meta">Stand: August 2026</p>
-      </section>
+          <article class="card" id="rechte">
+            <h2><span class="num">8</span>Deine Rechte</h2>
+            <p>
+              Du hast im Rahmen der gesetzlichen Vorschriften das Recht auf
+              Auskunft, Berichtigung, Löschung und Einschränkung der
+              Verarbeitung sowie ein Beschwerderecht bei einer
+              Datenschutz-Aufsichtsbehörde. Da die App keine Daten auf eigenen
+              Servern speichert, kannst du deine Daten jederzeit direkt in der
+              App einsehen, ändern und löschen.
+            </p>
+          </article>
 
-      <section class="note section">
-        <p>
-          Hinweis: Diese Vorlage reduziert praktische Risiken, ersetzt aber
-          keine individuelle Rechtsberatung.
-        </p>
-      </section>
+          <article class="card" id="website">
+            <h2><span class="num">9</span>Diese Website</h2>
+            <p>
+              Diese Seite wird über GitHub Pages (GitHub Inc.) bereitgestellt.
+              Beim Aufruf verarbeitet GitHub technische Zugriffsdaten,
+              insbesondere IP-Adressen, zu Sicherheits- und Betriebszwecken.
+              Die Seite selbst verwendet keine Cookies, Formulare oder
+              Analysedienste.
+            </p>
+            <p>
+              Fragen zum Datenschutz:
+              <a href="mailto:daniel.wehner@kg.de">daniel.wehner@kg.de</a>
+            </p>
+            <p class="meta">Stand: Dezember 2026 · App-Version 1.7</p>
+          </article>
+        </div>
+      </div>
     </main>
+
+    <footer>
+      <div class="wrap">
+        <span>© 2026 Daniel Wehner · Reisekosten für iPhone</span>
+        <nav aria-label="Fußzeile">
+          <a href="index.html">Start</a>
+          <a href="support.html">Hilfe</a>
+          <a href="mailto:daniel.wehner@kg.de">Kontakt</a>
+        </nav>
+      </div>
+    </footer>
   </body>
 </html>

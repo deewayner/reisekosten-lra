@@ -3,85 +3,160 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Reisekosten LRA</title>
+    <title>Reisekosten – Dienstfahrten erfassen und abrechnen</title>
     <meta
       name="description"
-      content="Support- und Datenschutzinformationen zur iOS-App Reisekosten LRA."
+      content="Reisekosten für iPhone: Fahrten in Sekunden erfassen, Route und Kilometer automatisch berechnen und die Monatsabrechnung als PDF erstellen. Ohne Konto, ohne Tracking."
     />
+    <meta name="theme-color" content="#2a55b8" />
+    <link rel="icon" href="assets/app-icon.png" />
+    <link rel="apple-touch-icon" href="assets/app-icon.png" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <main class="page">
-      <section class="hero">
-        <div class="hero-layout">
-          <div>
-            <div class="brand-row">
-              <img
-                class="brand-icon"
-                src="assets/app-icon.png"
-                alt="App-Icon von Reisekosten LRA"
-              />
-              <span class="badge">Reisekosten LRA</span>
-            </div>
-            <h1>Support und Datenschutz an einem Ort</h1>
-            <p class="lede">
-              Diese Seite stellt die oeffentlichen Informationen fuer App Store
-              Connect bereit: Hilfe zur App, Kontaktmoeglichkeiten und die
-              Datenschutzhinweise.
-            </p>
-            <div class="pill-list" aria-label="Funktionsueberblick">
-              <span class="pill">Fahrten erfassen</span>
-              <span class="pill">PDF-Export</span>
-              <span class="pill">Routen berechnen</span>
-            </div>
-            <nav class="nav" aria-label="Seitennavigation">
-              <a href="support.html">Support aufrufen</a>
-              <a class="secondary" href="datenschutz.html">Datenschutz lesen</a>
-            </nav>
-          </div>
+    <header class="topbar">
+      <div class="wrap">
+        <a class="logo" href="index.html">
+          <img src="assets/app-icon.png" alt="" />
+          <span>Reisekosten</span>
+        </a>
+        <nav class="topnav" aria-label="Hauptnavigation">
+          <a href="index.html" aria-current="page">Start</a>
+          <a href="support.html">Hilfe</a>
+          <a href="datenschutz.html">Datenschutz</a>
+        </nav>
+      </div>
+    </header>
 
-          <aside class="showcase" aria-label="App-Vorschau">
-            <div class="showcase-card">
-              <img
-                class="app-shot"
-                src="assets/app-preview.png"
-                alt="Vorschau der App Reisekosten LRA"
-              />
+    <main class="wrap">
+      <section class="hero">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <span class="eyebrow">
+              <img src="assets/app-icon.png" alt="" />
+              Für iPhone · Version 1.7
+            </span>
+            <h1>Dienstfahrten erfassen. Abrechnung fertig.</h1>
+            <p class="lede">
+              Adresse eingeben, Kilometer und Pauschalen werden berechnet –
+              am Monatsende wird daraus ein sauberes PDF. Ohne Konto, ohne
+              Tracking, direkt auf deinem iPhone.
+            </p>
+            <div class="actions">
+              <a class="btn" href="#funktionen">Funktionen ansehen</a>
+              <a class="btn ghost" href="support.html">Hilfe &amp; Kontakt</a>
             </div>
-          </aside>
+          </div>
+          <div class="hero-phones" aria-hidden="true">
+            <div class="phone back"><img src="assets/screen-route.jpg" alt="" /></div>
+            <div class="phone front"><img src="assets/screen-home.jpg" alt="" /></div>
+          </div>
         </div>
       </section>
 
-      <section class="grid">
-        <article class="card">
-          <h2>Support</h2>
-          <p>
-            Hilfe bei Installation, Bedienung, PDF-Export, Profilen und
-            allgemeinen Rueckfragen zur App.
-          </p>
-          <a class="button secondary" href="support.html">Zur Support-Seite</a>
-        </article>
-
-        <article class="card">
-          <h2>Datenschutz</h2>
-          <p>
-            Informationen zu gespeicherten Daten, Karten- und
-            Routingdiensten sowie zur Nutzung der App auf iPhone und iPad.
-          </p>
-          <a class="button secondary" href="datenschutz.html"
-            >Zur Datenschutz-Seite</a
-          >
-        </article>
+      <section class="block" id="funktionen">
+        <div class="block-head">
+          <span class="kicker">Funktionen</span>
+          <h2>Alles, was eine Fahrtkostenabrechnung braucht</h2>
+          <p>Vom ersten Kilometer bis zum fertigen PDF – ohne Tabellen und Taschenrechner.</p>
+        </div>
+        <div class="features">
+          <article class="card">
+            <div class="icon">🗺️</div>
+            <h3>Route automatisch</h3>
+            <p>Kilometer für Hin- und Rückweg werden berechnet – auch mit Zwischenstopp und Kartenvorschau.</p>
+          </article>
+          <article class="card">
+            <div class="icon teal">⚡️</div>
+            <h3>In Sekunden erfasst</h3>
+            <p>Häufige Fahrten speichern, die letzte Fahrt wiederholen oder Termine aus dem Kalender übernehmen.</p>
+          </article>
+          <article class="card">
+            <div class="icon orange">🧾</div>
+            <h3>Alles mitgerechnet</h3>
+            <p>Kilometergeld, Zeitpauschalen, Mitfahrer, Parken mit Belegfoto, Verpflegung und Übernachtung.</p>
+          </article>
+          <article class="card">
+            <div class="icon">📄</div>
+            <h3>PDF auf Knopfdruck</h3>
+            <p>Monat oder Zeitraum wählen, Summe prüfen und als PDF oder CSV teilen – fertig zum Einreichen.</p>
+          </article>
+          <article class="card">
+            <div class="icon teal">✅</div>
+            <h3>Status je Monat</h3>
+            <p>Offen, exportiert, erstattet – auf einen Blick sehen, was noch fehlt.</p>
+          </article>
+          <article class="card">
+            <div class="icon orange">🔒</div>
+            <h3>Deine Daten bleiben bei dir</h3>
+            <p>Gespeichert nur auf dem iPhone. Kein Konto, keine Werbung, automatische Sicherungen.</p>
+          </article>
+        </div>
       </section>
 
-      <section class="card">
-        <h2>Hinweis zur Bereitstellung</h2>
-        <p>
-          Die Seiten sind rein statisch aufgebaut und enthalten keine Formulare,
-          keinen Login, keine Zahlungsfunktion und keine eigenen Tracking- oder
-          Werbedienste.
-        </p>
+      <section class="block">
+        <div class="block-head">
+          <span class="kicker">Einblicke</span>
+          <h2>So sieht’s aus</h2>
+          <p>Klar, ruhig und im hellen wie im dunklen Modus gut lesbar.</p>
+        </div>
+        <div class="gallery">
+          <figure class="shot">
+            <div class="phone"><img src="assets/screen-home.jpg" alt="Startseite mit Erstattung des Monats und Fahrtenliste" loading="lazy" /></div>
+            <strong>Monat im Blick</strong><span>Erstattung, Kilometer, Status</span>
+          </figure>
+          <figure class="shot">
+            <div class="phone"><img src="assets/screen-route.jpg" alt="Berechnete Route mit Karte für Hin- und Rückweg" loading="lazy" /></div>
+            <strong>Route mit Karte</strong><span>Hin- und Rückweg getrennt</span>
+          </figure>
+          <figure class="shot">
+            <div class="phone"><img src="assets/screen-export.jpg" alt="Export-Blatt mit Zeitraum, Summe und PDF-Taste" loading="lazy" /></div>
+            <strong>Export</strong><span>PDF oder CSV</span>
+          </figure>
+          <figure class="shot">
+            <div class="phone"><img src="assets/screen-months.jpg" alt="Monatsübersicht mit Summen und Status je Monat" loading="lazy" /></div>
+            <strong>Monatsübersicht</strong><span>Summen und Anteile</span>
+          </figure>
+          <figure class="shot">
+            <div class="phone"><img src="assets/screen-reminders.jpg" alt="Einstellungen mit wöchentlicher Erinnerung und Monatsabschluss" loading="lazy" /></div>
+            <strong>Erinnerungen</strong><span>Nichts mehr vergessen</span>
+          </figure>
+          <figure class="shot">
+            <div class="phone"><img src="assets/screen-dark.jpg" alt="Startseite im Dunkelmodus" loading="lazy" /></div>
+            <strong>Dunkelmodus</strong><span>Passt sich dem iPhone an</span>
+          </figure>
+        </div>
+      </section>
+
+      <section class="block news">
+        <div>
+          <span class="badge-new">Neu in 1.7</span>
+          <h2>
+            Deine Reisekosten jetzt auch auf dem Homescreen
+          </h2>
+          <p class="news-lede">
+            Version 1.7 bringt ein Widget und erinnert dich rechtzeitig an die
+            Abrechnung.
+          </p>
+        </div>
+        <ul>
+          <li><div class="icon">📱</div><div><b>Homescreen-Widget</b><span>Erstattung des Monats, „Neue Fahrt“ und „Wiederholen“ direkt vom Homescreen.</span></div></li>
+          <li><div class="icon orange">🔔</div><div><b>Erinnerung zum Monatsabschluss</b><span>Am Monatsende, solange der Monat noch nicht exportiert ist.</span></div></li>
+          <li><div class="icon teal">📤</div><div><b>Neues Export-Blatt</b><span>Zeitraum wählen, Summe prüfen, PDF oder CSV teilen.</span></div></li>
+          <li><div class="icon">🌙</div><div><b>Überarbeiteter Dunkelmodus</b><span>Bessere Kontraste auf allen Seiten – und ein neues App-Icon.</span></div></li>
+        </ul>
       </section>
     </main>
+
+    <footer>
+      <div class="wrap">
+        <span>© 2026 Daniel Wehner · Reisekosten für iPhone</span>
+        <nav aria-label="Fußzeile">
+          <a href="support.html">Hilfe</a>
+          <a href="datenschutz.html">Datenschutz</a>
+          <a href="mailto:daniel.wehner@kg.de">Kontakt</a>
+        </nav>
+      </div>
+    </footer>
   </body>
 </html>
